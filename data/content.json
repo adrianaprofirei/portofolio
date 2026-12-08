@@ -130,6 +130,17 @@
 
   "smaller": [
     {
+      "title": "zentrim",
+      "summary": "SaaS in development for clippers paid by view-based campaigns: turns a long video into captioned vertical clips. Claude scores every moment, the frame follows the speaker’s face, and each account tracks its campaigns, posts, views and earnings. 177 automated tests.",
+      "stack": "Python, FastAPI, Redis queue, ffmpeg, Claude API, speech-to-text, OpenCV, Docker",
+      "links": [
+        {
+          "label": "Live preview",
+          "href": "https://n8n.apache-systems.com/clipper/"
+        }
+      ]
+    },
+    {
       "title": "Reel Studio",
       "summary": "Web app that generates short vertical videos with Google’s Veo and Gemini models and burns in word-by-word karaoke captions.",
       "stack": "Python, FastAPI, n8n, ffmpeg, Whisper, Google Veo and Gemini",
