@@ -20,7 +20,7 @@
       "problem": "People send several messages in a burst. Most webhook deliveries are receipts and echoes, not messages. And Meta retries the delivery if the acknowledgement is slow.",
       "built": "Acknowledge first, and drop the noise cheaply. One database statement elects a “leader” per sender; the leader waits 25 seconds, then answers the whole burst in one reply. The reply comes from an AI agent with conversation memory. Scheduled follow-ups run with error logging: 20,781 delivered.",
       "stack": "n8n, Redis, PostgreSQL",
-      "repo": "https://github.com/adrianaprofirei/Messenger-Chatbot",
+      "repo": "https://github.com/adrianaprofirei/messenger-ai-assistant",
       "note": "The public repository is a structure-only export and is not runnable.",
       "table": {
         "caption": "The system in numbers",
