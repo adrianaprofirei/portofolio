@@ -3,81 +3,526 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{title}}</title>
-<meta name="description" content="{{description}}">
-<meta name="author" content="{{name}}">
+<title>Adrian Aprofirei · AI Engineer &amp; Full-Stack Developer</title>
+<meta name="description" content="I build full-stack AI products end to end: GenAI apps, AI agents with tool calling and automation pipelines that run in production every day.">
+<meta name="author" content="Adrian Aprofirei">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#F3EFE6">
-{{canonical}}
+<meta name="theme-color" content="#FBFBFD">
+<link rel="canonical" href="https://adrian-aprofirei.vercel.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{title}}">
-<meta property="og:description" content="{{description}}">
-<meta property="og:image" content="{{og_image}}">
+<meta property="og:site_name" content="Adrian Aprofirei">
+<meta property="og:url" content="https://adrian-aprofirei.vercel.app/">
+<meta property="og:title" content="Adrian Aprofirei · AI Engineer &amp; Full-Stack Developer">
+<meta property="og:description" content="I build full-stack AI products end to end: GenAI apps, AI agents with tool calling and automation pipelines that run in production every day.">
+<meta property="og:image" content="https://adrian-aprofirei.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{name}}: I build AI assistants and automation pipelines that run in production.">
+<meta property="og:image:alt" content="Adrian Aprofirei, AI Engineer &amp; Full-Stack Developer, Iași, Romania">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adrian Aprofirei · AI Engineer &amp; Full-Stack Developer">
+<meta name="twitter:description" content="I build full-stack AI products end to end: GenAI apps, AI agents with tool calling and automation pipelines that run in production every day.">
+<meta name="twitter:image" content="https://adrian-aprofirei.vercel.app/og.png">
+<meta name="twitter:image:alt" content="Adrian Aprofirei, AI Engineer &amp; Full-Stack Developer, Iași, Romania">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/hero-poster.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <script src="main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Adrian Aprofirei",
+  "alternateName": "Adrian-Mihai Aprofirei",
+  "jobTitle": "AI Engineer",
+  "description": "AI engineer building full-stack AI products, AI agents and automation pipelines that run in production.",
+  "url": "https://adrian-aprofirei.vercel.app/",
+  "image": "https://adrian-aprofirei.vercel.app/og.png",
+  "address": {"@type": "PostalAddress", "addressLocality": "Iași", "addressCountry": "RO"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Alexandru Ioan Cuza University of Iași"},
+  "sameAs": ["https://github.com/adrianaprofirei", "https://www.linkedin.com/in/adrian-mihai-aprofirei-75aa511bb/"]
+}
+</script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to the work</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="page">
 
-<header class="g masthead">
-  <div class="span-1-4 who">{{name}}</div>
-  <div class="span-5-3 where">{{location}}</div>
-  <nav class="span-8-5" aria-label="Sections">
-    <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="{{cv}}" download>Download CV</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="dots" aria-hidden="true"></div>
+
+<header class="site-header">
+  <nav class="glass nav" aria-label="Main">
+    <a href="#home" class="brand" aria-label="Adrian Aprofirei, back to top"><span class="brand-mark">AA</span><span class="navL">Adrian</span></a>
+    <div class="navL nav-links">
+      <a href="#about" class="nav-link is-current">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <a href="#contact" class="navL nav-cta">Let's talk</a>
+    <button type="button" class="navB nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <svg class="ico-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <svg class="ico-open" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </nav>
+  <div class="glass navB nav-menu" id="nav-menu" hidden>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-menu-cta">Let's talk</a>
+  </div>
 </header>
 
-<section class="intro" aria-label="Introduction">
-  <div class="g">
-    <h1 class="span-1-11">Adrian-Mihai Aprofirei</h1>
-    <p class="span-1-7 positioning">{{positioning}}</p>
-  </div>
-  <div class="g proof">
-    <p class="span-1-3 proof-label">{{proof_label}}</p>
-    <p class="span-4-9 proof-text">{{proof}}</p>
+<main id="main">
+
+<section id="home" class="hero">
+  <div class="aurora aurora-1" aria-hidden="true"></div>
+  <div class="aurora aurora-2" aria-hidden="true"></div>
+  <div class="aurora aurora-3" aria-hidden="true"></div>
+  <video class="bg-video" data-src="media/hero.mp4" poster="media/hero-poster.webp" width="1600" height="900" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-main">
+      <div class="intro chip hero-chip"><span class="live-dot" aria-hidden="true"><span></span><span></span></span>Available for roles &amp; freelance · Iași, Romania</div>
+      <h1 class="intro hero-title">
+        <span class="hero-name">Adrian Aprofirei</span><span class="sr-only">, AI Engineer and Full-Stack Developer</span>
+        <span class="hero-role" aria-hidden="true"><span class="hero-role-sizer">Full-Stack Developer</span><span><span class="grad" id="role">AI Engineer</span><span class="caret"></span></span></span>
+      </h1>
+      <p class="intro hero-lead">I build full-stack AI products end to end: GenAI apps, AI agents with tool calling and automation pipelines, from the prompt, the REST API and the UI to the server they run on. Most of what you'll see below <b>runs in production every day</b>, not just in a demo.</p>
+      <div class="intro hero-ctas">
+        <a href="#work" class="btn-dark">View my work<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <a href="#contact" class="btn-ring"><span class="btn-ring-spin" aria-hidden="true"></span><span class="btn-ring-face"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get in touch</span></a>
+        <a href="https://github.com/adrianaprofirei" class="icon-btn" aria-label="GitHub"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/adrian-mihai-aprofirei-75aa511bb/" class="icon-btn" aria-label="LinkedIn"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg></a>
+        <a href="cv.pdf" class="icon-btn" aria-label="Download CV"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      </div>
+      <div class="intro hero-stats">
+        <div class="glass stat">
+          <div class="stat-head"><span class="live-dot" aria-hidden="true"><span></span><span></span></span><span class="lbl lbl-sm stat-live">Live</span></div>
+          <div class="stat-num" data-count>2.2M+</div>
+          <div class="lbl lbl-sm stat-label">automation runs in production</div>
+        </div>
+        <div class="glass stat">
+          <div class="stat-head"><span class="stat-dot" aria-hidden="true"></span><span class="lbl lbl-sm stat-shipped">Shipped</span></div>
+          <div class="stat-num" data-count>6</div>
+          <div class="lbl lbl-sm stat-label">AI products built end to end</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="intro hero-side">
+      <div class="glass term" role="img" aria-label="Live terminal replaying four of my pipelines: a Reel Studio batch, a zentrim clip run, the Messenger assistant answering a message and the clinic receptionist booking a slot.">
+        <div class="term-bar">
+          <div class="term-lights"><span></span><span></span><span></span></div>
+          <div class="term-path" data-term="path">~/reel-studio — batch</div>
+          <span class="term-live"><span class="dot6"></span>LIVE</span>
+        </div>
+        <div class="term-body">
+          <div class="term-cmd"><span class="term-prompt">$</span> <span data-term="cmd">reels batch --pairs 40 --model veo-3.1</span><span class="term-caret"></span></div>
+          <div class="term-row"><span class="term-mark">✓</span><span class="term-name">queue</span><span class="term-detail">40 pairs · round-robin</span></div>
+          <div class="term-row"><span class="term-mark is-run">→</span><span class="term-name">generate</span><span class="term-detail">Veo 3.1 · Vertex AI</span></div>
+          <div class="term-row"><span class="term-mark">✓</span><span class="term-name">transcribe</span><span class="term-detail">Whisper · word timings</span></div>
+          <div class="term-row"><span class="term-mark">✓</span><span class="term-name">captions</span><span class="term-detail">style: karaoke</span></div>
+          <div class="term-row"><span class="term-mark">✓</span><span class="term-name">export</span><span class="term-detail">batch.zip · ZIP64</span></div>
+          <div class="term-foot" data-term="foot"><span class="badge-green"><span class="dot6"></span><span data-term="badge">production</span></span><span class="term-foot-text" data-term="note">Vertex AI · used daily</span></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<main>
-  <div id="work" class="g section-head section-head-work"><h2 class="span-1-4">Three case studies</h2></div>
-  {{cases}}
-
-  <section class="smaller" aria-labelledby="h-more">
-    <div class="g section-head"><h2 id="h-more" class="span-1-4">Smaller projects</h2></div>
-    <ul class="smaller-list">{{smaller}}</ul>
-  </section>
-
-  <section id="about" class="about" aria-labelledby="h-about">
-    <div class="g section-head">
-      <h2 id="h-about" class="span-1-3">About</h2>
-      <div class="span-4-7 about-text">{{about}}</div>
+<section id="about" class="about">
+  <h2 class="rv h2 about-h2">Engineer at the intersection of <span class="grad">AI &amp; automation</span></h2>
+  <div class="glass rv about-card">
+    <div class="about-cols">
+      <p>I'm <b>Adrian</b>, a computer science graduate from Iași, Romania. I build AI systems that do real work: assistants that hold thousands of conversations, agents that book appointments, and pipelines that turn an idea into a finished, captioned video.</p>
+      <p>Since 2026 I've shipped AI products that real people use every day, from a Messenger assistant with <b>22,000+ conversations</b> to a video studio a team runs on. I come from performance marketing, so I build for results, not demos.</p>
     </div>
-    <div class="g section-head section-head-thin stack-row">
-      <h2 class="span-1-3">Stack</h2>
-      <dl class="span-4-7 stack">{{stack}}</dl>
+    <div class="about-chips">
+      <span class="chip"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7C5CFF" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Iași, Romania</span>
+      <span class="chip"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>BSc Computer Science</span>
+      <span class="chip"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Open to roles &amp; freelance</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="contact" class="contact" aria-labelledby="h-contact">
-    <div class="g section-head">
-      <h2 id="h-contact" class="span-1-3">Contact</h2>
-      <div class="span-4-9">
-        <p class="email"><a href="mailto:{{email}}">{{email}}</a></p>
-        <ul class="contact-rows">{{contact_rows}}</ul>
+<section class="stack" aria-labelledby="stack-h">
+  <div class="section-head stack-head">
+    <h2 id="stack-h" class="rv h2">The stack behind <span class="grad">the work</span></h2>
+    <p class="section-sub">Tools I've shipped real systems with.</p>
+  </div>
+  <div class="marquee">
+    <div class="mq">
+      <span class="chip tech"><img src="icons/spark.svg" alt="" width="20" height="20" loading="lazy">OpenAI</span>
+      <span class="chip tech"><img src="icons/claude.svg" alt="" width="20" height="20" loading="lazy">Claude</span>
+      <span class="chip tech"><img src="icons/googlegemini.svg" alt="" width="20" height="20" loading="lazy">Gemini</span>
+      <span class="chip tech"><img src="icons/googlecloud.svg" alt="" width="20" height="20" loading="lazy">Google Cloud</span>
+      <span class="chip tech"><img src="icons/spark.svg" alt="" width="20" height="20" loading="lazy">Whisper</span>
+      <span class="chip tech"><img src="icons/elevenlabs.svg" alt="" width="20" height="20" loading="lazy">ElevenLabs</span>
+      <span class="chip tech"><img src="icons/n8n.svg" alt="" width="20" height="20" loading="lazy">n8n</span>
+      <span class="chip tech"><img src="icons/python.svg" alt="" width="20" height="20" loading="lazy">Python</span>
+      <span class="chip tech"><img src="icons/fastapi.svg" alt="" width="20" height="20" loading="lazy">FastAPI</span>
+      <span class="chip tech"><img src="icons/openjdk.svg" alt="" width="20" height="20" loading="lazy">Java</span>
+      <span class="chip tech"><img src="icons/typescript.svg" alt="" width="20" height="20" loading="lazy">TypeScript</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/spark.svg" alt="" width="20" height="20" loading="lazy">OpenAI</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/claude.svg" alt="" width="20" height="20" loading="lazy">Claude</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/googlegemini.svg" alt="" width="20" height="20" loading="lazy">Gemini</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/googlecloud.svg" alt="" width="20" height="20" loading="lazy">Google Cloud</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/spark.svg" alt="" width="20" height="20" loading="lazy">Whisper</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/elevenlabs.svg" alt="" width="20" height="20" loading="lazy">ElevenLabs</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/n8n.svg" alt="" width="20" height="20" loading="lazy">n8n</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/python.svg" alt="" width="20" height="20" loading="lazy">Python</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/fastapi.svg" alt="" width="20" height="20" loading="lazy">FastAPI</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/openjdk.svg" alt="" width="20" height="20" loading="lazy">Java</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/typescript.svg" alt="" width="20" height="20" loading="lazy">TypeScript</span>
+    </div>
+    <div class="mq r">
+      <span class="chip tech"><img src="icons/postgresql.svg" alt="" width="20" height="20" loading="lazy">PostgreSQL</span>
+      <span class="chip tech"><img src="icons/redis.svg" alt="" width="20" height="20" loading="lazy">Redis</span>
+      <span class="chip tech"><img src="icons/docker.svg" alt="" width="20" height="20" loading="lazy">Docker</span>
+      <span class="chip tech"><img src="icons/nginx.svg" alt="" width="20" height="20" loading="lazy">nginx</span>
+      <span class="chip tech"><img src="icons/cloudflare.svg" alt="" width="20" height="20" loading="lazy">Cloudflare</span>
+      <span class="chip tech"><img src="icons/linux.svg" alt="" width="20" height="20" loading="lazy">Linux</span>
+      <span class="chip tech"><img src="icons/ffmpeg.svg" alt="" width="20" height="20" loading="lazy">ffmpeg</span>
+      <span class="chip tech"><img src="icons/meta.svg" alt="" width="20" height="20" loading="lazy">Meta Ads</span>
+      <span class="chip tech"><img src="icons/githubactions.svg" alt="" width="20" height="20" loading="lazy">GitHub Actions</span>
+      <span class="chip tech"><img src="icons/git.svg" alt="" width="20" height="20" loading="lazy">Git</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/postgresql.svg" alt="" width="20" height="20" loading="lazy">PostgreSQL</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/redis.svg" alt="" width="20" height="20" loading="lazy">Redis</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/docker.svg" alt="" width="20" height="20" loading="lazy">Docker</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/nginx.svg" alt="" width="20" height="20" loading="lazy">nginx</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/cloudflare.svg" alt="" width="20" height="20" loading="lazy">Cloudflare</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/linux.svg" alt="" width="20" height="20" loading="lazy">Linux</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/ffmpeg.svg" alt="" width="20" height="20" loading="lazy">ffmpeg</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/meta.svg" alt="" width="20" height="20" loading="lazy">Meta Ads</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/githubactions.svg" alt="" width="20" height="20" loading="lazy">GitHub Actions</span>
+      <span class="chip tech" aria-hidden="true"><img src="icons/git.svg" alt="" width="20" height="20" loading="lazy">Git</span>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills" aria-label="Skills">
+  <div class="skills-grid">
+    <div class="glass rv skill">
+      <h3 class="skill-title">Languages</h3>
+      <div class="chip-row mt16"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Bash</span><span class="chip">Dart</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">AI &amp; Agents</h3>
+      <div class="chip-row mt16"><span class="chip">OpenAI API</span><span class="chip">Claude API</span><span class="chip">Tool calling</span><span class="chip">LangChain agents</span><span class="chip">Prompt engineering</span><span class="chip">Conversation memory</span><span class="chip">Guardrails &amp; budgets</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">GenAI Media</h3>
+      <div class="chip-row mt16"><span class="chip">Vertex AI</span><span class="chip">Google Veo</span><span class="chip">Gemini</span><span class="chip">Whisper</span><span class="chip">ElevenLabs TTS</span><span class="chip">ffmpeg / libass</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">Automation</h3>
+      <div class="chip-row mt16"><span class="chip">n8n (queue mode)</span><span class="chip">Webhooks</span><span class="chip">Meta Graph API</span><span class="chip">Redis queues</span><span class="chip">Schedulers &amp; cron</span><span class="chip">Round-robin job queues</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">Backend &amp; Data</h3>
+      <div class="chip-row mt16"><span class="chip">FastAPI</span><span class="chip">REST APIs</span><span class="chip">Server-Sent Events</span><span class="chip">PostgreSQL</span><span class="chip">SQLite</span><span class="chip">Redis</span><span class="chip">JDBC</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">Frontend</h3>
+      <div class="chip-row mt16"><span class="chip">HTML / CSS / JS</span><span class="chip">React</span><span class="chip">Flutter</span><span class="chip">Responsive UI</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">Growth &amp; Performance Marketing</h3>
+      <div class="chip-row mt16"><span class="chip">CPA campaigns</span><span class="chip">Meta Ads</span><span class="chip">Paid traffic</span><span class="chip">Funnel building</span><span class="chip">Landing pages</span><span class="chip">Conversion tracking</span><span class="chip">A/B testing</span></div>
+    </div>
+    <div class="glass rv skill">
+      <h3 class="skill-title">DevOps &amp; Infra</h3>
+      <div class="chip-row mt16"><span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">nginx</span><span class="chip">Cloudflare</span><span class="chip">Linux VPS</span><span class="chip">Google Cloud (Vertex AI, Cloud Storage, IAM)</span><span class="chip">GitHub Actions</span><span class="chip">Certbot</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="section-head">
+    <h2 class="rv h2">Things I've <span class="grad">built</span></h2>
+    <p class="section-sub">Production systems, SaaS and GenAI pipelines, plus where it started.</p>
+  </div>
+
+  <div class="g3 work-grid">
+
+    <article class="glass rv wide card">
+      <div class="msgr-visual">
+        <div class="msgr-glow" aria-hidden="true"></div>
+        <div class="msgr-chat" aria-hidden="true">
+          <div class="bubble">Bonjour</div>
+          <div class="bubble">vous êtes là ?</div>
+          <div class="bubble">je voulais savoir comment ça marche</div>
+          <div class="bubble bubble-out">Bonjour ! Je vous explique en deux minutes…</div>
+        </div>
+        <div class="msgr-badge">● 3 msgs batched · 25 s window</div>
+      </div>
+      <div class="card-body-lg">
+        <div class="card-kicker"><span class="lbl">Production · Multi-tenant AI agent</span><span class="badge-green"><span class="dot6"></span>In production since 2026</span></div>
+        <h3 class="card-title card-title-lg">Messenger AI Assistant</h3>
+        <p class="card-text text-msgr">A production AI conversation agent serving <b>98 Facebook Pages in 3 languages</b> from a single webhook. It answers in each Page's voice, remembers the whole conversation and follows up when people go quiet. Under the hood it batches message bursts with a 25-second leader-election window, drops receipts and echoes in milliseconds, and acknowledges Meta first and thinks later.</p>
+        <div class="tiles">
+          <div class="tile tile-v"><div class="tile-num" data-count>218,466</div><div class="lbl lbl-sm tile-label">messages stored</div></div>
+          <div class="tile tile-v"><div class="tile-num" data-count>22,305</div><div class="lbl lbl-sm tile-label">people in conversation</div></div>
+          <div class="tile tile-v"><div class="tile-num" data-count>2.2M+</div><div class="lbl lbl-sm tile-label">workflow executions</div></div>
+          <div class="tile tile-t"><div class="tile-num" data-count>20,781</div><div class="lbl lbl-sm tile-label">follow-ups delivered</div></div>
+          <div class="tile tile-t"><div class="tile-num" data-count>9,160</div><div class="lbl lbl-sm tile-label">AI replies in one day</div></div>
+          <div class="tile tile-t"><div class="tile-num" data-count>168K</div><div class="lbl lbl-sm tile-label">webhook events, peak day</div></div>
+        </div>
+        <div class="langs">
+          <div class="langbar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="langs-legend"><span>64 French</span><span>30 Italian</span><span>4 Spanish Pages</span></div>
+        </div>
+        <div class="infra">
+          <div class="lbl lbl-sm">Infrastructure</div>
+          <div class="flow"><span class="chip">Cloudflare</span>→<span class="chip">nginx</span>→<span class="chip">n8n main</span>→<span class="chip">Redis queue</span>→<span class="chip">n8n worker</span>→<span class="chip">Postgres 16</span></div>
+          <div class="infra-note">Queue mode · memory-capped containers · origin locked to Cloudflare IPs · zero-downtime config changes</div>
+        </div>
+        <div class="chip-row mt20"><span class="chip">n8n</span><span class="chip">OpenAI</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span><span class="chip">Meta Graph API</span><span class="chip">Docker</span><span class="chip">nginx</span><span class="chip">Cloudflare</span></div>
+        <div class="card-links"><a href="https://github.com/adrianaprofirei/messenger-ai-assistant">Workflows ↗</a><a href="https://github.com/adrianaprofirei/messenger-ai-assistant-infra">Infrastructure ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv card">
+      <div class="card-media media-230 bg-zentrim"><img src="media/zentrim.webp" alt="zentrim landing page: AI clipping built for clippers" width="800" height="470" loading="lazy" decoding="async" class="pos-top"></div>
+      <div class="card-body">
+        <span class="lbl">SaaS · AI video clipping</span>
+        <h3 class="card-title">zentrim</h3>
+        <p class="card-text">A SaaS for clippers paid by view-based campaigns. It turns a long video into captioned vertical clips: Claude scores every moment, the frame follows the speaker's face, and each account tracks campaigns, posts, views and earnings. 177 automated tests.</p>
+        <div class="chip-row mt16"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Redis</span><span class="chip">Claude API</span><span class="chip">ffmpeg</span><span class="chip">Docker</span></div>
+        <div class="card-cta"><a href="https://n8n.apache-systems.com/clipper/">Live preview ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv card">
+      <div class="card-media media-230 bg-clinic"><img src="media/clinic-demo-poster.webp" alt="AI receptionist booking an appointment in chat, with the booking on the reception dashboard" width="1052" height="572" loading="lazy" decoding="async" class="pos-0"></div>
+      <div class="card-body">
+        <span class="lbl">AI agent · Tool calling</span>
+        <h3 class="card-title">Clinic AI Receptionist</h3>
+        <p class="card-text">An AI receptionist for a (fictional) dental clinic. It answers questions, checks real availability and books appointments in the chat; each booking appears live on the reception dashboard over Server-Sent Events. Demo mode, guardrails, a daily AI budget and a lost-revenue calculator.</p>
+        <div class="chip-row mt16"><span class="chip">FastAPI</span><span class="chip">OpenAI tool calling</span><span class="chip">SSE</span><span class="chip">Docker</span><span class="chip">nginx</span></div>
+        <div class="card-cta"><a href="https://github.com/adrianaprofirei/clinic-ai-receptionist">GitHub ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv wide card">
+      <div class="reel-media"><img src="media/reel-studio.webp" alt="Reel Studio: the reel composer with a finished, captioned 9:16 clip" width="1600" height="900" loading="lazy" decoding="async"></div>
+      <div class="card-body-lg">
+        <span class="lbl">GenAI · Full-stack SaaS · Google Cloud</span>
+        <h3 class="card-title card-title-lg">Reel Studio</h3>
+        <p class="card-text text-reel">A multi-user web studio for AI vertical video that a small team uses every day. Each person links their own <b>Google Cloud / Vertex AI</b> project, sealed with AES-GCM and billed directly. It generates clips with <b>Veo 3 / 3.1</b> and <b>Gemini</b>, turns a script plus one photo into a 90-second podcast-style reel that <b>Gemini watches and cuts by itself</b>, burns in captions from Whisper word timings in 10 styles, and returns whole batches as one ZIP64.</p>
+        <div class="tiles tiles-sm">
+          <div class="tile tile-v"><div class="tile-num" data-count>500</div><div class="lbl tile-label">pairs per click</div></div>
+          <div class="tile tile-v"><div class="tile-num" data-count>10</div><div class="lbl tile-label">caption styles</div></div>
+          <div class="tile tile-t"><div class="tile-num">15.9→1.1</div><div class="lbl tile-label">min queue wait</div></div>
+          <div class="tile tile-t"><div class="tile-num" data-count>455</div><div class="lbl tile-label">generations, 1 day</div></div>
+        </div>
+        <div class="chip-row mt18"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Vertex AI</span><span class="chip">Veo</span><span class="chip">Gemini</span><span class="chip">Whisper</span><span class="chip">n8n</span><span class="chip">ffmpeg / libass</span><span class="chip">Docker</span></div>
+        <div class="card-cta-plain"><a href="https://github.com/adrianaprofirei/reel-studio">GitHub ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv card">
+      <div class="card-media media-210 bg-storyforge"><img src="media/storyforge-ui.webp" alt="StoryForge web UI: an episode preview with its shot and dialogue timeline" width="1360" height="860" loading="lazy" decoding="async" class="pos-0"></div>
+      <div class="card-body">
+        <span class="lbl">GenAI · Animation pipeline</span>
+        <h3 class="card-title">StoryForge</h3>
+        <p class="card-text">Turns a story idea into fully rendered 9:16 animated shorts, automatically: a versioned series bible, multi-part arcs with cliffhangers, LLM screenplays validated against a JSON Schema, lip-sync, an automatic shot list, quality gates and a React UI.</p>
+        <div class="chip-row mt16"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">LLMs</span><span class="chip">TTS</span></div>
+        <div class="card-cta"><a href="https://github.com/adrianaprofirei/storyforge">GitHub ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv card">
+      <div class="card-media media-210 bg-shorts"><video class="poster-shorts" data-src="media/shorts-factory.mp4" width="800" height="420" muted autoplay loop playsinline preload="metadata" aria-label="Shorts Factory animatic: scenes play in a phone frame with captions, characters beside it"></video></div>
+      <div class="card-body">
+        <span class="lbl">LLM · Content automation</span>
+        <h3 class="card-title">Shorts Factory</h3>
+        <p class="card-text">A CLI production line for animated shorts: ideas, then a script with a critic loop (Claude), ElevenLabs voice, an audio mix at −14 LUFS, an animatic and shot prompts, and final assembly with captions and automated QA.</p>
+        <div class="chip-row mt16"><span class="chip">Python</span><span class="chip">Claude API</span><span class="chip">ElevenLabs</span><span class="chip">ffmpeg</span></div>
+        <div class="card-cta"><a href="https://github.com/adrianaprofirei/shorts-factory">GitHub ↗</a></div>
+      </div>
+    </article>
+
+    <article class="glass rv card">
+      <div class="card-media media-210 bg-liminova"><img src="media/liminova.webp" alt="Liminova landing page: websites and AI assistants for local businesses" width="800" height="470" loading="lazy" decoding="async" class="pos-top"></div>
+      <div class="card-body">
+        <div class="card-kicker card-kicker-sm"><span class="lbl">Agency concept · AI for local business</span><span class="pill-paused">Paused</span></div>
+        <h3 class="card-title">Liminova</h3>
+        <p class="card-text">Websites plus AI chatbots (website and WhatsApp) for local businesses, starting with clinics and salons in Iași. It finds businesses on Google Maps, scores their sites with PageSpeed Insights and sends a free redesign demo by cold email. The Clinic AI Receptionist began as its sales demo.</p>
+        <div class="chip-row mt16"><span class="chip">Google Maps API</span><span class="chip">PageSpeed Insights</span><span class="chip">AI chatbots</span><span class="chip">Cold outreach</span></div>
+        <div class="card-cta"><a href="https://liminova.pages.dev">liminova.pages.dev ↗</a></div>
+      </div>
+    </article>
+
+  </div>
+
+  <h3 class="rv early-h">Where it started</h3>
+  <div class="early-grid">
+    <a href="https://github.com/adrianaprofirei/Bachelor-s-degree-project" class="glass rv early">
+      <span class="lbl lbl-sm">Java Card · Bachelor thesis</span>
+      <span class="early-title">UCACS: Campus Access Control</span>
+      <span class="early-desc">A smart-card applet holding PIN, zone permissions and presence on-card, plus a Java 21 terminal that measures real attendance per zone.</span>
+      <span class="early-stack">Java Card 3.1 · Java 21 · PostgreSQL</span>
+    </a>
+    <a href="https://github.com/adrianaprofirei/LFAC" class="glass rv early">
+      <span class="lbl lbl-sm">Compilers · University</span>
+      <span class="early-title">LFAC: C-like Language</span>
+      <span class="early-desc">My own C-like programming language with a lexer, a parser and a semantic analyzer.</span>
+      <span class="early-stack">C · Flex · Bison</span>
+    </a>
+    <a href="https://github.com/adrianaprofirei/APad" class="glass rv early">
+      <span class="lbl lbl-sm">Mobile · Flutter</span>
+      <span class="early-title">APad</span>
+      <span class="early-desc">A notepad for Android to open, edit and save text files.</span>
+      <span class="early-stack">Flutter · Dart</span>
+    </a>
+    <a href="https://github.com/adrianaprofirei/Electron" class="glass rv early">
+      <span class="lbl lbl-sm">C++ · University</span>
+      <span class="early-title">Electron</span>
+      <span class="early-desc">A team-built app to draw and edit electronic circuit diagrams.</span>
+      <span class="early-stack">C++</span>
+    </a>
+    <a href="https://github.com/adrianaprofirei/CandyCrush" class="glass rv early">
+      <span class="lbl lbl-sm">C++ · Game</span>
+      <span class="early-title">CandyCrush</span>
+      <span class="early-desc">A tile-matching game built in a team of two for the informatics certificate.</span>
+      <span class="early-stack">C++</span>
+    </a>
+  </div>
+
+  <div class="more">
+    <a href="https://github.com/adrianaprofirei" class="btn-ring btn-ring-lg"><span class="btn-ring-spin" aria-hidden="true"></span><span class="btn-ring-face"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>More on GitHub ↗</span></a>
+  </div>
+</section>
+
+<section id="experience" class="exp">
+  <div class="section-head">
+    <h2 class="rv h2">The road I've <span class="grad">travelled</span></h2>
+    <p class="section-sub">From computer science in Iași to building AI products full-time.</p>
+  </div>
+  <div class="timeline">
+    <svg class="hideM tl-curve" aria-hidden="true" viewBox="0 0 100 1000" preserveAspectRatio="none"><path d="M50 0 C 85 160, 15 330, 50 500 S 85 840, 50 1000" fill="none" stroke="rgba(71,85,105,.28)" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+
+    <div class="tl">
+      <div class="tlN tl-node"><span class="glass tl-dot tl-dot-blue"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9l10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span></div>
+      <div class="glass rv tlL tl-card">
+        <h3 class="tl-title">BSc Computer Science</h3>
+        <div class="tl-org">Faculty of Computer Science, "Alexandru Ioan Cuza" University of Iași</div>
+        <div class="tl-place">Iași, Romania</div>
+        <div class="tl-date">OCT 2021 – JUN 2024</div>
+        <ul class="tl-list">
+          <li>Built a strong base in algorithms, data structures, operating systems, networks, databases and compilers.</li>
+          <li>Designed my own C-like programming language with a lexer, parser and semantic analyzer (Flex/Bison).</li>
+          <li>Shipped team projects in C++ (a circuit editor, a tile-matching game) and Flutter (an Android notepad).</li>
+          <li>Thesis: a smart-card campus access control system on Java Card 3.1, with timetable-aware access and attendance measured per zone.</li>
+        </ul>
+        <div class="chip-row mt16"><span class="chip">Java</span><span class="chip">C/C++</span><span class="chip">SQL</span><span class="chip">Java Card</span><span class="chip">Flutter</span></div>
       </div>
     </div>
-  </section>
+
+    <div class="tl">
+      <div class="tlN tl-node"><span class="glass tl-dot tl-dot-violet"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11v3l11 5V6L3 11Z"/><path d="M14 8a4 4 0 0 1 0 8M7 14l1 5h3"/></svg></span></div>
+      <div class="glass rv tlR tl-card">
+        <h3 class="tl-title">Social Media, CPA Marketing &amp; Automation</h3>
+        <div class="tl-org">Independent project</div>
+        <div class="tl-place">Iași, Romania</div>
+        <div class="tl-date">JAN 2026 – AUG 2026</div>
+        <ul class="tl-list">
+          <li>Managed Facebook, Instagram and TikTok pages end to end: content strategy, reels and photo content.</li>
+          <li>Ran CPA marketing: paid traffic on Meta Ads, funnels and landing pages, conversion tracking and testing, optimised for cost per acquisition.</li>
+          <li>Built the AI Messenger assistant behind the pages. It started here and grew into a production system: 98 Pages, 22,000+ people, 218,000+ messages.</li>
+          <li>Built Reel Studio's Google Cloud integration: per-user Vertex AI projects for Veo and Gemini video generation. The team still uses it every day.</li>
+          <li>Learned to measure everything: reach, replies and conversions drove each iteration.</li>
+        </ul>
+        <div class="chip-row mt16"><span class="chip">n8n</span><span class="chip">OpenAI</span><span class="chip">Meta Graph API</span><span class="chip">Google Cloud</span><span class="chip">CPA</span><span class="chip">Meta Ads</span><span class="chip">Funnels</span></div>
+      </div>
+    </div>
+
+    <div class="tl">
+      <div class="tlN tl-node"><span class="tl-now"><span class="tl-now-ping" aria-hidden="true"></span><span class="tl-now-core"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span></span></div>
+      <div class="glass rv tlL tl-card tl-card-now">
+        <div class="tl-head"><h3 class="tl-title">AI Engineer</h3><span class="tl-badge">NOW</span></div>
+        <div class="tl-org">GenAI · Automation · SaaS · Self-employed</div>
+        <div class="tl-place">Remote · Iași, Romania</div>
+        <div class="tl-date">SEP 2026 – PRESENT</div>
+        <ul class="tl-list">
+          <li>Run a multi-tenant AI Messenger assistant in production: 218,000+ messages, 22,000+ people, 98 Pages in 3 languages, up to 9,000+ AI replies a day and 2.2M+ executions.</li>
+          <li>Building zentrim, an AI clipping SaaS: Claude-scored highlights, face-tracked vertical crops, campaign and earnings tracking, 177 tests.</li>
+          <li>Build AI agents with tool calling for local businesses, such as an AI receptionist that books appointments live into a clinic's dashboard.</li>
+          <li>Ship Reel Studio, a full-stack GenAI video SaaS on Google Cloud / Vertex AI (Veo, Gemini, Whisper) that a small team uses daily, and self-host everything with Docker, nginx and Cloudflare.</li>
+        </ul>
+        <div class="chip-row mt16"><span class="chip">LLMs</span><span class="chip">AI Agents</span><span class="chip">n8n</span><span class="chip">FastAPI</span><span class="chip">Docker</span><span class="chip">GenAI</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contact-wrap">
+  <video class="bg-video poster-contact" data-src="media/contact.mp4" width="1600" height="900" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="contact-veil" aria-hidden="true"></div>
+  <div class="contact-inner">
+    <section id="contact" class="contact">
+      <div class="section-head">
+        <h2 class="rv h2">Let's build something <span class="grad">great</span></h2>
+        <p class="section-sub">Have a role, a project or an automation idea? My inbox is open.</p>
+      </div>
+      <div class="contact-cols">
+        <div class="glass rv contact-card">
+          <h3 class="contact-title">Get in touch</h3>
+          <p class="contact-text">Open to full-time roles, freelance work and AI automation projects. I usually reply within a day.</p>
+          <div class="contact-list">
+            <a href="mailto:aprofireiadrianmihai1@gmail.com" class="contact-row"><span class="contact-ico ico-violet"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><span class="lbl lbl-sm lbl-block">Email</span><span class="contact-val">aprofireiadrianmihai1<wbr>@gmail.com</span></span></a>
+            <div class="contact-row"><span class="contact-ico ico-blue"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><span class="lbl lbl-sm lbl-block">Location</span><span class="contact-val">Iași, Romania · remote-friendly, EU time zone</span></span></div>
+            <a href="cv.pdf" class="contact-row"><span class="contact-ico ico-teal"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span><span class="lbl lbl-sm lbl-block">CV</span><span class="contact-val">Download CV (PDF)</span></span></a>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/adrianaprofirei" class="icon-btn icon-btn-sm" aria-label="GitHub"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+            <a href="https://www.linkedin.com/in/adrian-mihai-aprofirei-75aa511bb/" class="icon-btn icon-btn-sm" aria-label="LinkedIn"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.5Z"/></svg></a>
+          </div>
+        </div>
+        <form class="glass rv contact-form" action="mailto:aprofireiadrianmihai1@gmail.com" method="post" enctype="text/plain">
+          <div class="form-row">
+            <label class="field field-half"><span class="lbl lbl-sm">Name</span><input class="input input-line" name="name" placeholder="Jane Doe" autocomplete="name"></label>
+            <label class="field field-half"><span class="lbl lbl-sm">Email</span><input class="input input-line" name="email" type="email" placeholder="jane@company.com" autocomplete="email"></label>
+          </div>
+          <label class="field"><span class="lbl lbl-sm">Message</span><textarea class="input input-area" name="message" rows="6" placeholder="Tell me about the role, the project or the idea…"></textarea></label>
+          <button type="submit" class="submit">Send message <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg></button>
+        </form>
+      </div>
+    </section>
+  </div>
+</div>
+
 </main>
 
-<footer class="footer">{{name}}, {{location}}</footer>
+<footer class="footer">
+  <div class="glass footer-card">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <div class="footer-brand"><span class="footer-mark" aria-hidden="true">AA</span>Adrian Aprofirei</div>
+        <p class="footer-text">AI engineer building assistants, agents and automation that run in production.</p>
+        <a href="#contact" class="footer-cta">Start a conversation</a>
+      </div>
+      <nav aria-label="Explore">
+        <div class="lbl lbl-sm">Explore</div>
+        <div class="footer-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+      </nav>
+      <div>
+        <div class="lbl lbl-sm">Connect</div>
+        <div class="footer-social"><a href="https://github.com/adrianaprofirei">GitHub ↗</a><span class="footer-sep" aria-hidden="true">·</span><a href="https://www.linkedin.com/in/adrian-mihai-aprofirei-75aa511bb/">LinkedIn ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>Made with <span class="heart" role="img" aria-label="love">♥</span> in Iași, Romania</span><a href="#home" class="footer-top-link">Back to top ↑</a></div>
+  </div>
+</footer>
+
 </div>
 </body>
 </html>
