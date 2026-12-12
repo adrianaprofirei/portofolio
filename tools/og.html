@@ -1,20 +1,36 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>og</title>
-<link rel="stylesheet" href="../src/fonts/fonts.css">
+<!-- Source of src/og.png. Serve the repo root and screenshot this page at 1200×630 (see README). -->
 <style>
-  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #F3EFE6; color: #1A1916; }
-  .f { position: absolute; inset: 0; padding: 0 72px; box-sizing: border-box; font-family: "Source Sans 3", sans-serif; }
-  .top { display: flex; justify-content: space-between; padding: 30px 0 18px; border-bottom: 1px solid #1A1916; font-size: 22px; }
-  .top b { font-weight: 600; } .top span { color: #57524A; }
-  h1 { margin: 64px 0 0; font: 400 112px/0.94 "Newsreader", serif; letter-spacing: -2.5px; }
-  p { margin: 30px 0 0; font: italic 400 38px/1.2 "Newsreader", serif; max-width: 900px; }
-  .rule { position: absolute; left: 72px; right: 72px; bottom: 56px; border-top: 1px solid #1A1916; padding-top: 14px;
-          font-size: 20px; color: #57524A; }
-  .rule em { color: #8E2A1E; font-style: normal; font-weight: 600; }
+  @font-face{font-family:'Inter';font-weight:400 700;src:url(../src/fonts/inter-latin.woff2) format('woff2')}
+  @font-face{font-family:'Inter';font-weight:400 700;src:url(../src/fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-017F,U+0218-021B}
+  @font-face{font-family:'Sora';font-weight:500 800;src:url(../src/fonts/sora-latin.woff2) format('woff2')}
+  @font-face{font-family:'JetBrains Mono';font-weight:400 600;src:url(../src/fonts/jetbrains-mono-latin.woff2) format('woff2')}
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{position:relative;background:linear-gradient(165deg,#F4ECD9 0%,#EDE6D3 38%,#D3E9E4 72%,#BFE0E2 100%);color:#18181B;font-family:Inter,sans-serif}
+  .blob{position:absolute;border-radius:50%}
+  .b1{width:640px;height:640px;right:-140px;top:-240px;background:rgba(124,92,255,.32);filter:blur(110px)}
+  .b2{width:560px;height:560px;right:14%;bottom:-320px;background:rgba(20,184,166,.34);filter:blur(110px)}
+  .b3{width:420px;height:420px;left:48%;top:4%;background:rgba(59,130,246,.18);filter:blur(100px)}
+  .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(24,24,27,.07) 1px,transparent 1px);background-size:22px 22px}
+  .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,251,253,.9) 0%,rgba(251,251,253,.5) 50%,rgba(251,251,253,0) 82%)}
+  .f{position:absolute;inset:0;padding:68px 80px 64px;display:flex;flex-direction:column}
+  .top{display:flex;align-items:center;gap:18px}
+  .mark{display:grid;place-items:center;width:64px;height:64px;border-radius:18px;background:#0A0A0A;color:#fff;font:700 22px Sora,sans-serif;letter-spacing:-.02em}
+  .chip{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:999px;border:1px solid rgba(24,24,27,.09);background:rgba(255,255,255,.75);font-size:20px;color:#3F3F46}
+  .chip i{width:11px;height:11px;border-radius:50%;background:#10B981}
+  h1{margin:auto 0 0;font:700 96px/1.04 Sora,sans-serif;letter-spacing:-.035em}
+  .role{margin-top:6px;font:700 50px/1.15 Sora,sans-serif;letter-spacing:-.03em}
+  .grad{background:linear-gradient(90deg,#7C5CFF,#3B82F6 55%,#14B8A6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .bottom{display:flex;justify-content:space-between;align-items:center;margin-top:40px;font:500 20px 'JetBrains Mono',monospace;color:#52525B}
 </style></head>
-<body><div class="f">
-  <div class="top"><b>Adrian-Mihai Aprofirei</b><span>Iași, Romania</span></div>
-  <h1>Adrian-Mihai<br>Aprofirei</h1>
-  <p>I build AI assistants and automation pipelines that run in production.</p>
-  <div class="rule"><em>In production:</em> 98 Facebook Pages on one webhook, 14,100 executions an hour at peak.</div>
-</div></body></html>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="dots"></div><div class="veil"></div>
+<div class="f">
+  <div class="top"><span class="mark">AA</span><span class="chip"><i></i>Available for roles &amp; freelance · Iași, Romania</span></div>
+  <h1>Adrian Aprofirei</h1>
+  <div class="role"><span class="grad">AI Engineer &amp; Full-Stack Developer</span></div>
+  <div class="bottom"><span>GenAI apps · AI agents · automation in production</span><span>adrian-aprofirei.vercel.app</span></div>
+</div>
+</body></html>

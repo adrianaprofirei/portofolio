@@ -1,45 +1,78 @@
 # Portfolio
 
-Static personal site. No framework, no npm, no trackers. Python 3 (standard library only) renders
-`data/content.json` into `site/`.
+Adrian Aprofirei's personal site: one static page, no framework, no npm, no trackers.
+The design comes from a Claude Design file and is reproduced as plain HTML, CSS and JS.
+`build.py` (Python 3, standard library only) copies `src/` to `site/` and adds `cv.pdf`.
 
 ```
-data/content.json   all content: hero numbers, projects, about, stack, contact
-src/                page template, CSS, JS, self-hosted fonts, favicon, OG image, optimised media
-build.py            renders the template + data into site/
+src/index.html        the page: every word is written here, sections #home #about #skills #work #experience #contact
+src/styles.css        the design's global CSS, then its inline styles as classes, section by section
+src/main.js           typewriter, live terminal, mobile menu, header hide, count-up, videos, spotlight, cursor
+src/404.html          not-found page (absolute paths, inline CSS)
+src/fonts/            Inter, Sora, JetBrains Mono: woff2, latin + latin-ext
+src/media/            WebP images, MP4 videos and their posters
+src/icons/            tech logos for the stack marquee (SVG)
+src/og.png            social preview, 1200×630, rendered from tools/og.html
+build.py              src/ → site/, cv.pdf → site/cv.pdf
 tools/check_links.py  checks every local file, #anchor and external URL in site/
-tools/og.html       source of src/og.png (screenshot it at 1200×630)
-cv.pdf              copied to site/cv.pdf by the build
+tools/og.html         source of src/og.png
+cv.pdf                copied to site/cv.pdf by the build
 ```
 
 ## Build and preview
 
 ```bash
-python build.py
-python -m http.server 8765 --directory site
-python tools/check_links.py
+python3 build.py
+python3 -m http.server 8765 --directory site     # http://127.0.0.1:8765
+python3 tools/check_links.py
 ```
 
-## Add a project
+## Editing
 
-- A smaller project: add an object to `smaller` in `data/content.json` (`title`, `summary`, `stack`, `links`).
-- A case study: add an object to `cases`. `layout` picks one of three article layouts:
-  `lead` (text and a numbers `table`, wide diagram below), `split` (side note, a `wide` recording,
-  three columns, `left`/`right` screenshots) or `media-first` (`tall-1`/`tall-2` media beside the text,
-  then a diagram and a `strip`). Media go in `media` with the matching `slot`. The diagram is `flow`:
-  `direction` `row` or `column`, and `nodes` in order (`label`, optional `sub`, `shape: "decision"`,
-  `out` for the label on the next arrow, `branch` for a side exit). `**bold**` works in text fields.
-  Figures and tables are numbered automatically in page order.
+- **Text**: edit `src/index.html` directly. Numbers marked `data-count` count up from 0 when they come
+  into view; the text in the HTML is the final value, so keep it as it should read (`2.2M+`, `218,466`).
+- **Hero roles and terminal**: `ROLES` and `SC` (the four terminal scenarios) at the top of the
+  typewriter section of `src/main.js`. A terminal scenario has exactly five rows.
+- **A project card**: copy an `<article class="glass card">` block inside `#work`. Images get `width`,
+  `height`, `loading="lazy"` and `decoding="async"`.
+- **Styles**: the classes follow the page order in `src/styles.css`. Rules that differ from the design
+  are marked `Not in the design` with the reason.
 
-Put media in `src/media/`. Convert GIFs to muted MP4 first, for example:
+## Media
+
+- Images: WebP, at most 1600 px wide, quality about 82, for example
+  `cwebp -q 82 -resize 1600 0 shot.png -o src/media/shot.webp`.
+- Videos: muted MP4 that starts fast:
+  `ffmpeg -i in.mov -an -movflags +faststart -c:v libx264 -pix_fmt yuv420p -crf 26 -vf "scale=trunc(iw/2)*2:-2" out.mp4`.
+  In the HTML a video has `data-src` (not `src`): `main.js` loads it after the page has loaded, plays it
+  only while it is on screen, and never loads it with reduced motion or Save-Data, where the poster shows.
+- Posters: the hero video uses a `poster` attribute. Videos further down get their poster as a CSS
+  background (`.poster-*` in `styles.css`), so it loads only when its section comes near.
+
+## Fonts
+
+Self-hosted from Google Fonts, `font-display: swap`. The latin files are Google's as they are. The
+latin-ext files are cut down to Latin Extended-A plus Ș/Ț (every European Latin alphabet), which took
+Inter's from 85 KB to 15 KB. To rebuild one from Google's full latin-ext file:
 
 ```bash
-ffmpeg -i demo.gif -an -movflags +faststart -c:v libx264 -pix_fmt yuv420p -crf 26 -vf "scale=trunc(iw/2)*2:-2" demo.mp4
+pyftsubset inter-latin-ext-full.woff2 --unicodes="U+0100-017F,U+0218-021B" \
+  --layout-features='*' --flavor=woff2 --output-file=src/fonts/inter-latin-ext.woff2
 ```
+
+and keep `unicode-range` in `src/styles.css` (and `tools/og.html`) the same as `--unicodes`.
+
+## Social preview
+
+Serve the repo root (`python3 -m http.server 8766`), open `http://127.0.0.1:8766/tools/og.html` in
+Chrome at a 1200×630 viewport and save the screenshot as `src/og.png`.
 
 ## Deploy
 
-Push to `main` with GitHub Pages set to "GitHub Actions" (Settings → Pages). The workflow in
-`.github/workflows/pages.yml` runs `build.py` and publishes `site/`. All paths are relative, so it works
-at `username.github.io` and at `username.github.io/repo/`. Once the URL is known, put it in
-`site.url` in `content.json` so the canonical link and absolute OG image URL are emitted.
+- **Vercel** (the live site, https://adrian-aprofirei.vercel.app): `vercel.json` runs `python3 build.py`
+  and serves `site/`. Every pull request gets a preview deployment.
+- **GitHub Pages**: `.github/workflows/pages.yml` runs `python build.py` and publishes `site/`.
+
+All paths in the page are relative, so it works at a domain root and under `/repo/`. The canonical
+link, Open Graph URL, image and JSON-LD use `https://adrian-aprofirei.vercel.app/`: change them in the
+`<head>` of `src/index.html` if the domain changes.
